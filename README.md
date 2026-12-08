@@ -35,13 +35,13 @@ engine, and a findings report with a prioritized remediation roadmap.
 
 ## Deliverables
 
-- [`Risk-Assessment-Report.docx`](Risk-Assessment-Report.docx): full risk assessment report (Word)
+- [`Risk-Assessment-Report.docx`](scripts/Risk-Assessment-Report.docx): full risk assessment report (Word)
 - [`Risk-Assessment-NIST-CSF.xlsx`](Risk-Assessment-NIST-CSF.xlsx): risk register workbook (Excel)
 
 ## Repository structure
 
 ```
-grc-risk-assessment-fintech/
+risk-assessment-fintech/
 ├── README.md                     ← you are here
 ├── docs/
 │   ├── 01-company-scenario.md    ← fictional company, scope, data, compliance drivers
@@ -86,5 +86,7 @@ NIST SP 800-53 Rev. 5 · CIS Controls v8
 
 ---
 
-*Part of a three-project GRC portfolio. Next: a multi-framework controls crosswalk
-(NIST CSF ⇄ 800-53 ⇄ ISO 27001 ⇄ CIS).*
+*Part of a three-project GRC portfolio. Companions: the
+[multi-framework controls crosswalk](https://github.com/Salimmbaye/grc-controls-crosswalk)
+(NIST CSF ⇄ 800-53 ⇄ ISO 27001 ⇄ CIS) and the
+[SOX ITGC assessment](https://github.com/Salimmbaye/sox-itgc-assessment).*
